@@ -25,7 +25,7 @@ The application searches for a target number within a fixed, sorted dataset: `[1
 ## Project Structure
 
 ```
-Pertemuan7.py   - Main application source code
+Linear_Binary_Search_GUI.py - Main application source code
 ```
 
 ## Getting Started
@@ -41,7 +41,7 @@ git clone https://github.com/DanuSetiawan05/Python-GUI-Linear-And-Binary-Search.
 cd Python-GUI-Linear-And-Binary-Search
 
 # 2. Run the application
-python Pertemuan7.py
+python Linear_Binary_Search_GUI.py
 ```
 
 ## Author
