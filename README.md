@@ -2,7 +2,7 @@
 
 A simple desktop GUI application built with Python (Tkinter) that lets the user search for a number within a fixed dataset using either the Linear Search or Binary Search algorithm, selectable through radio buttons.
 
-> This project was completed as a coursework assignment for Advanced Algorithms in semester 3, developed as an individual project.
+> *This project was completed as a coursework assignment for Advanced Algorithms in semester 3, developed as an individual project.*
 
 ## Key Features
 
